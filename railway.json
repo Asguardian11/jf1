@@ -1,0 +1,6 @@
+{
+  "$schema": "https://cdn.railway.app/schema.json",
+  "build": {
+    "builder": "dockerfile"
+  }
+}
